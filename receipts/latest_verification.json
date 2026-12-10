@@ -1,0 +1,444 @@
+{
+  "repository": "absolute-shtuki-foundry",
+  "author": "macxman",
+  "nodeVersion": "v22.23.5",
+  "refereeConfig": {
+    "suite": "absolute-shtuki-foundry-v1",
+    "minMarginOverBaseline": 0.1,
+    "maxPVal": 0.005,
+    "nBoot": 2000,
+    "nPerm": 1500
+  },
+  "refereeHash": "183ac12fb1018ee6",
+  "summary": {
+    "verifiedCount": 5,
+    "totalCampaigns": 5,
+    "allVerified": true,
+    "totalElapsedMs": 518
+  },
+  "campaigns": [
+    {
+      "campaign": "Campaign 1 — Function-Field Weil RH on C x C & Missing Spec(Z) x Spec(Z) Wall",
+      "refereeHash": "183ac12fb1018ee6",
+      "elapsedMs": 129,
+      "verified": true,
+      "genus2WeilRH": {
+        "smoothCurvesAudited": 9,
+        "maxModulusResidualVsSqrtQ": 8.882e-16,
+        "allCastelnuovoNegativeExact": true,
+        "sampleCurves": [
+          {
+            "curve": "y^2 = x^5 + 1x + 1 over F_5",
+            "N1": 6,
+            "N2": 46,
+            "a1": 0,
+            "a2": 10,
+            "maxModulusErrVsSqrtQ": 0,
+            "castelnuovoD2": -20,
+            "exactNeg2gq": -20
+          },
+          {
+            "curve": "y^2 = x^5 + 2x + 1 over F_7",
+            "N1": 10,
+            "N2": 46,
+            "a1": -2,
+            "a2": 0,
+            "maxModulusErrVsSqrtQ": 4.441e-16,
+            "castelnuovoD2": -28,
+            "exactNeg2gq": -28
+          },
+          {
+            "curve": "y^2 = x^5 + 1x + 2 over F_11",
+            "N1": 10,
+            "N2": 150,
+            "a1": 2,
+            "a2": 16,
+            "maxModulusErrVsSqrtQ": 4.441e-16,
+            "castelnuovoD2": -44,
+            "exactNeg2gq": -44
+          },
+          {
+            "curve": "y^2 = x^5 + 3x + 1 over F_11",
+            "N1": 8,
+            "N2": 134,
+            "a1": 4,
+            "a2": 14,
+            "maxModulusErrVsSqrtQ": 4.441e-16,
+            "castelnuovoD2": -44,
+            "exactNeg2gq": -44
+          },
+          {
+            "curve": "y^2 = x^5 + 1x + 1 over F_13",
+            "N1": 15,
+            "N2": 177,
+            "a1": -1,
+            "a2": 4,
+            "maxModulusErrVsSqrtQ": 4.441e-16,
+            "castelnuovoD2": -52,
+            "exactNeg2gq": -52
+          }
+        ]
+      },
+      "refereeAudit": {
+        "curvesPerClass": 24,
+        "weilRHCriticalCircleScore": {
+          "auc": 1,
+          "se": 0,
+          "zVsNull": 500000,
+          "pVal": 0.0007
+        },
+        "matchedPrimeQBaseline": {
+          "auc": 0.5,
+          "se": 0.0856,
+          "zVsNull": 0,
+          "pVal": 1
+        },
+        "marginOverBaseline": 0.5
+      },
+      "outerWall": {
+        "name": "Missing Spec(Z) x_{F_1} Spec(Z) Surface-Product Wall",
+        "functionFieldProductDim": 2,
+        "specZProductOverZDim": 1,
+        "algebraicIdentity": "Z (x)_Z Z === Z  (Krull dim 1, NOT 2!)",
+        "diagnosis": "Weil's proof of RH over F_q succeeds because C x_{F_q} C is a 2-dimensional surface carrying Hodge-index / Castelnuovo negativity D^2 = -2gq < 0. Because Z is the initial ring, Z (x)_Z Z === Z collapses to dimension 1, erasing the product diagonal intersection pairing unless an absolute base F_1 below Z exists."
+      }
+    },
+    {
+      "campaign": "Campaign 2 — Drinfeld Rank-2 Shtuka Frobenius Traces & Missing Global Frobenius on Z",
+      "refereeHash": "183ac12fb1018ee6",
+      "elapsedMs": 99,
+      "verified": true,
+      "drinfeldModuleCertification": {
+        "baseField": "F_3[t]",
+        "drinfeldModule": "phi_t = t + tau + tau^2 (rank 2)",
+        "irreduciblePrimesAudited": 29,
+        "exactFqScalarTraces": "29/29",
+        "exactGekelerDeterminantMatches": "29/29",
+        "exactDrinfeldWeilDegreeBounds": "29/29",
+        "sampleTraces": [
+          {
+            "degP": 3,
+            "aP": [
+              2
+            ],
+            "degAP": 0,
+            "weilCeiling": 1
+          },
+          {
+            "degP": 3,
+            "aP": [
+              2
+            ],
+            "degAP": 0,
+            "weilCeiling": 1
+          },
+          {
+            "degP": 3,
+            "aP": [
+              1
+            ],
+            "degAP": 0,
+            "weilCeiling": 1
+          },
+          {
+            "degP": 3,
+            "aP": [
+              1
+            ],
+            "degAP": 0,
+            "weilCeiling": 1
+          },
+          {
+            "degP": 3,
+            "aP": [
+              1
+            ],
+            "degAP": 0,
+            "weilCeiling": 1
+          }
+        ]
+      },
+      "refereeAudit": {
+        "primesPerClass": 26,
+        "drinfeldWeilMargin": {
+          "auc": 1,
+          "se": 0,
+          "zVsNull": 500000,
+          "pVal": 0.0007
+        },
+        "matchedPrimeDegreeBaseline": {
+          "auc": 0.5,
+          "se": 0.0668,
+          "zVsNull": 0,
+          "pVal": 1
+        },
+        "marginOverBaseline": 0.5
+      },
+      "outerWall": {
+        "name": "Non-Existence of Global Ring-Endomorphism Frobenius on Z (Mod p^2 Wall)",
+        "oddPrimesAudited": 167,
+        "additivityFailuresModP2": "167/167",
+        "firstWieferichPrime": 1093,
+        "diagnosis": "Over F_q[t], Frobenius tau(x) = x^q is a true ring endomorphism making rank-2 Drinfeld modules and shtukas (E ---> tau* E) exact (29/29 primes certified). Over Z, (1+1)^p - 1^p - 1^p !== 0 (mod p^2) for 167/167 odd primes p <= 1000, blocking naive global shtukas over Spec(Z)."
+      }
+    },
+    {
+      "campaign": "Campaign 3 — Exact p-Typical Witt Vectors W_4(Z) & Borger Lambda-Ring F_1 Wall",
+      "refereeHash": "183ac12fb1018ee6",
+      "elapsedMs": 107,
+      "verified": true,
+      "wittRingIdentities": {
+        "primesAudited": [
+          2,
+          3,
+          5
+        ],
+        "distributivityExact": "30/30",
+        "teichmullerMultiplicativityExact": "30/30",
+        "frobeniusVerschiebungFVeqP": "30/30",
+        "projectionFormulaExact": "30/30"
+      },
+      "borgerLambdaRing": {
+        "fermatQuotientIntegrality": "244/244",
+        "primes": [
+          2,
+          3,
+          5,
+          7
+        ]
+      },
+      "refereeAudit": {
+        "pairsPerClass": 30,
+        "ghostHomomorphismScore": {
+          "auc": 1,
+          "se": 0,
+          "zVsNull": 500000,
+          "pVal": 0.0007
+        },
+        "matchedInputNormBaseline": {
+          "auc": 0.5,
+          "se": 0.0722,
+          "zVsNull": 0,
+          "pVal": 1
+        },
+        "marginOverBaseline": 0.5
+      },
+      "outerWall": {
+        "name": "Non-Linearity of Borger delta_p & Non-Flat F_1 Base-Change Wall",
+        "prime": 5,
+        "nonAdditivityWitnesses": "100/100",
+        "exactDefectFormula": "delta_p(x+y) - delta_p(x) - delta_p(y) = -sum_{k=1}^{p-1} (1/p) C(p,k) x^k y^{p-k}",
+        "diagnosis": "Exact BigInt Witt vectors W_n(Z) unify Frobenius lifts across all primes via Borger's Lambda-ring F_1 descent (244/244 integral Fermat quotients), yet delta_p is strictly non-linear on 100% of positive pairs (100/100), preventing a linear cohomology tensor product Z (x)_{F_1} Z."
+      }
+    },
+    {
+      "campaign": "Campaign 4 — Fargues-Fontaine Curve X_FF, Mazur's Inequality & Archimedean Wall",
+      "refereeHash": "183ac12fb1018ee6",
+      "elapsedMs": 79,
+      "verified": true,
+      "farguesFontaineAudit": {
+        "allCanonicalIsocrystalsExact": true,
+        "tensorSlopeAdditivityExact": true,
+        "isocrystals": [
+          {
+            "name": "Ordinary Elliptic Curve (g=1, slopes 0, 1)",
+            "slopes": [
+              0,
+              1
+            ],
+            "hodgeY": [
+              0,
+              0,
+              1
+            ],
+            "newtonY": [
+              0,
+              0,
+              1
+            ],
+            "mazurMinSlack": 0,
+            "mazurAdmissible": true
+          },
+          {
+            "name": "Supersingular Elliptic Curve (g=1, slope 1/2, 1/2)",
+            "slopes": [
+              0.5,
+              0.5
+            ],
+            "hodgeY": [
+              0,
+              0,
+              1
+            ],
+            "newtonY": [
+              0,
+              0.5,
+              1
+            ],
+            "mazurMinSlack": 0,
+            "mazurAdmissible": true
+          },
+          {
+            "name": "Supersingular Abelian Surface (g=2, slope 1/2 x 4)",
+            "slopes": [
+              0.5,
+              0.5,
+              0.5,
+              0.5
+            ],
+            "hodgeY": [
+              0,
+              0,
+              0,
+              1,
+              2
+            ],
+            "newtonY": [
+              0,
+              0.5,
+              1,
+              1.5,
+              2
+            ],
+            "mazurMinSlack": 0,
+            "mazurAdmissible": true
+          },
+          {
+            "name": "Mixed-Slope Rank-3 Isocrystal (slopes 1/2, 1/2, 2)",
+            "slopes": [
+              0.5,
+              0.5,
+              2
+            ],
+            "hodgeY": [
+              0,
+              0,
+              1,
+              3
+            ],
+            "newtonY": [
+              0,
+              0.5,
+              1,
+              3
+            ],
+            "mazurMinSlack": 0,
+            "mazurAdmissible": true
+          }
+        ]
+      },
+      "refereeAudit": {
+        "polygonsPerClass": 30,
+        "mazurAdmissibilitySlack": {
+          "auc": 1,
+          "se": 0,
+          "zVsNull": 500000,
+          "pVal": 0.0007
+        },
+        "matchedEndpointBaseline": {
+          "auc": 0.5,
+          "se": 0,
+          "zVsNull": 0,
+          "pVal": 1
+        },
+        "marginOverBaseline": 0.5
+      },
+      "outerWall": {
+        "name": "Archimedean Infinity-Place Tilting Wall",
+        "pairsAudited": 100,
+        "padicP5UltrametricExact": "100/100",
+        "archimedeanUltrametricViolations": "100/100",
+        "diagnosis": "Scholze's tilting equivalence C -> C^flat and Fargues-Fontaine local p-adic shtukas rely on the ultrametric inequality |x+y|_p <= max(|x|_p, |y|_p) (100/100 exact at finite p). At the Archimedean place infinity, ultrametricity fails on 100/100 positive pairs, preventing any char-p tilt or Fargues-Fontaine curve at infinity."
+      }
+    },
+    {
+      "campaign": "Campaign 5 — Scholze 'Absolute Shtuki' 5-Axiom Synthesis & Analytic-Stack Wall",
+      "refereeHash": "183ac12fb1018ee6",
+      "elapsedMs": 100,
+      "verified": true,
+      "absoluteShtukiMatrix": {
+        "allAxiomCountsExact": true,
+        "geometries": [
+          {
+            "name": "Global Function Field Curve C / F_q",
+            "axioms": {
+              "surface2DProduct": 1,
+              "ringEndoFrobenius": 1,
+              "charPTilting": 1,
+              "localShtukaModuli": 1,
+              "positivityBridge": 1
+            },
+            "score": 5,
+            "rhStatus": "PROVEN (Weil 1948 / Drinfeld-Lafforgue Shtukas)"
+          },
+          {
+            "name": "Local p-adic Fargues-Fontaine Curve X_FF",
+            "axioms": {
+              "surface2DProduct": 1,
+              "ringEndoFrobenius": 1,
+              "charPTilting": 1,
+              "localShtukaModuli": 1,
+              "positivityBridge": 0
+            },
+            "score": 4,
+            "rhStatus": "LOCAL SHTUKAS PROVEN (Scholze-Weinstein); missing Archimedean place inf"
+          },
+          {
+            "name": "Borger Lambda-Ring Spec(Z) / F_1",
+            "axioms": {
+              "surface2DProduct": 0,
+              "ringEndoFrobenius": 0,
+              "charPTilting": 1,
+              "localShtukaModuli": 1,
+              "positivityBridge": 0
+            },
+            "score": 2,
+            "rhStatus": "Simultaneous Witt lifts exist, but delta_p non-linear & dim(Z x_Z Z)=1"
+          },
+          {
+            "name": "Naive Global Spec(Z) U {infinity}",
+            "axioms": {
+              "surface2DProduct": 0,
+              "ringEndoFrobenius": 0,
+              "charPTilting": 0,
+              "localShtukaModuli": 0,
+              "positivityBridge": 1
+            },
+            "score": 1,
+            "rhStatus": "OPEN (RH): missing 2D product, global Frobenius, and Archimedean tilt"
+          }
+        ]
+      },
+      "positivityMirrorCheck": {
+        "matrixSize": 4,
+        "choleskyPositiveDefinite": true,
+        "minCholeskyPivot": 0.074056
+      },
+      "refereeAudit": {
+        "objectsPerClass": 30,
+        "shtukaAxiomCompleteness": {
+          "auc": 1,
+          "se": 0,
+          "zVsNull": 500000,
+          "pVal": 0.0007
+        },
+        "matchedBundleRankBaseline": {
+          "auc": 0.5,
+          "se": 0.0736,
+          "zVsNull": 0,
+          "pVal": 1
+        },
+        "marginOverBaseline": 0.5
+      },
+      "outerWall": {
+        "name": "Scholze Global 'Curve Over F_1' & Condensed Analytic-Stack Wall",
+        "missingGlobalAxiomsOnSpecZ": [
+          "1. 2D Surface Product Collapse: Krull dim(Z (x)_Z Z) = 1 != 2",
+          "2. Global Frobenius Non-Additivity: 2^p - 2 != 0 (mod p^2) for 167/167 odd primes <= 1000",
+          "3. Archimedean Non-Ultrametricity: |x+y|_inf > max(|x|_inf,|y|_inf) on 100/100 positive pairs (blocks tilting C -> C^flat)"
+        ],
+        "diagnosis": "Function fields satisfy 5/5 shtuka axioms and local p-adic Fargues-Fontaine curves satisfy 4/5, whereas global Spec(Z) U {infinity} hits three simultaneous algebraic-analytic obstructions that motivate Clausen-Scholze Condensed Mathematics and Analytic Stacks to realize Absolute Shtuki."
+      }
+    }
+  ]
+}

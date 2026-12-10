@@ -1,0 +1,29 @@
+{
+  "name": "absolute-shtuki-foundry",
+  "version": "1.0.0",
+  "description": "Zero-dependency exact algebraic verification suite for function-field Weil RH on C x C, rank-2 Drinfeld modules over F_q[t], BigInt p-typical Witt vectors W_4(Z), Fargues-Fontaine Newton polygons, and Scholze's Absolute Shtuki global obstructions.",
+  "type": "module",
+  "author": "macxman",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "verify": "node scripts/run_all.mjs",
+    "test": "node scripts/run_all.mjs",
+    "campaign1": "node src/campaign1_weil_rh_c_cross_c.mjs",
+    "campaign2": "node src/campaign2_drinfeld_shtukas_fqt.mjs",
+    "campaign3": "node src/campaign3_witt_vectors_borger_f1.mjs",
+    "campaign4": "node src/campaign4_fargues_fontaine_mazur.mjs",
+    "campaign5": "node src/campaign5_absolute_shtuki_synthesis.mjs"
+  },
+  "keywords": [
+    "shtukas",
+    "drinfeld-modules",
+    "fargues-fontaine",
+    "witt-vectors",
+    "weil-conjectures",
+    "f1-geometry",
+    "arithmetic-geometry"
+  ]
+}

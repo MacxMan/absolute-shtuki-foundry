@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this computational suite or formal obstruction receipts, please cite it as below."
+title: "Absolute Shtuki Foundry: Function-Field Weil Positivity, Drinfeld Shtukas, Exact p-Typical Witt Vectors, Fargues-Fontaine Slopes, and Spec(Z) Obstructions"
+type: software
+authors:
+  - alias: macxman
+repository-code: "https://github.com/MacxMan/absolute-shtuki-foundry"
+license: MIT
+date-released: 2026-12-10
+keywords:
+  - absolute shtuki
+  - drinfeld modules
+  - weil riemann hypothesis
+  - witt vectors
+  - lambda rings
+  - fargues-fontaine curve
+  - arithmetic geometry
+  - computational verification
